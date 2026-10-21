@@ -1,0 +1,270 @@
+[
+  {
+    "unvan": "Bilgisayar İşletmeni",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Mühendis",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "İtfaiye Eri",
+    "grup": "ZabitaItfaiye"
+  },
+  {
+    "unvan": "Şube Müdürü",
+    "grup": "MudurSef"
+  },
+  {
+    "unvan": "Zabıta Memuru",
+    "grup": "ZabitaItfaiye"
+  },
+  {
+    "unvan": "Tekniker",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Veteriner Hekim",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Zabıta Komiseri",
+    "grup": "ZabitaItfaiye"
+  },
+  {
+    "unvan": "Ekonomist",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Teknisyen",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "İmar ve Şehircilik Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Peyzaj Mimarı",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Şehir Plancısı",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Mimar",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Uzman",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Şef",
+    "grup": "MudurSef"
+  },
+  {
+    "unvan": "Memur",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Tarımsal Hizmetler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Arkeolog",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Avukat",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Hizmetli",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "İtfaiye Çavuşu",
+    "grup": "ZabitaItfaiye"
+  },
+  {
+    "unvan": "Şoför",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "Tahsildar",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "Ambar Memuru",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "Gassal",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "Hemşire",
+    "grup": "Saglik"
+  },
+  {
+    "unvan": "Genel Sekreter Yardımcısı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Mutemet",
+    "grup": "YardimciHizmet"
+  },
+  {
+    "unvan": "Sağlık Memuru",
+    "grup": "Saglik"
+  },
+  {
+    "unvan": "Mali Hizmetler Uzmanı",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "İç Denetçi",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Çevre Koruma ve Kontrol Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Strateji Uzmanı",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "İstatistikçi",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Tabip",
+    "grup": "Saglik"
+  },
+  {
+    "unvan": "Kültür ve Sosyal İşler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Kütüphaneci",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Biyolog",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Grafiker",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Eğitmen",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Sosyal Çalışmacı",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Fizikçi",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Ulaşım Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Mali Hizmetler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Basın Yayın ve Halkla İlişkiler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Genel Sekreter",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Daire Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "İnsan Kaynakları ve Eğitim Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "İşletme ve İştirakler Daire Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Bilgi İşlem Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Destek Hizmetleri Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "İtfaiye Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "İlçe Hizmetleri 1. Bölge Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Fen İşleri Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Park ve Bahçeler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Harita Teknikeri",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Programcı",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Sanat Tarihçisi",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Fizyoterapist",
+    "grup": "Saglik"
+  },
+  {
+    "unvan": "Çözümleyici",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Dekoratör",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Sosyolog",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Kameraman",
+    "grup": "Memur"
+  },
+  {
+    "unvan": "Kimyager",
+    "grup": "UzmanTeknikYuksek"
+  },
+  {
+    "unvan": "Dış İlişkiler Dairesi Başkanı",
+    "grup": "UstYonetici"
+  },
+  {
+    "unvan": "Özel Kalem Müdürü",
+    "grup": "MudurSef"
+  }
+]

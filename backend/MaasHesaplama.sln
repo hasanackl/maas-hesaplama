@@ -1,0 +1,67 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 18
+VisualStudioVersion = 18.9.12112.369 stable
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaasHesaplama.Domain", "src\MaasHesaplama.Domain\MaasHesaplama.Domain.csproj", "{6EDAE73A-A74A-437F-85DF-ED9B05703021}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaasHesaplama.Application", "src\MaasHesaplama.Application\MaasHesaplama.Application.csproj", "{5EAD3319-E78D-41A8-B640-B83113C86C12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaasHesaplama.Infrastructure", "src\MaasHesaplama.Infrastructure\MaasHesaplama.Infrastructure.csproj", "{18C750DC-803E-44CF-A8C3-08CE9DADB1F6}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "MaasHesaplama.API", "src\MaasHesaplama.API\MaasHesaplama.API.csproj", "{DA920A96-62A0-4234-8566-6020AFB58F42}"
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "frontend", "frontend", "{99BBD132-4913-45B4-8D63-C3678F0AAB7C}"
+	ProjectSection(SolutionItems) = preProject
+		..\frontend\index.html = ..\frontend\index.html
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "js", "js", "{6A42F696-FCCB-4ACC-9407-E4439BC36B16}"
+	ProjectSection(SolutionItems) = preProject
+		..\frontend\js\app.js = ..\frontend\js\app.js
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "css", "css", "{649EC06C-8D09-4CD4-BCC9-D75C41A780B8}"
+	ProjectSection(SolutionItems) = preProject
+		..\frontend\css\style.css = ..\frontend\css\style.css
+	EndProjectSection
+EndProject
+Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "icons", "icons", "{BFAFFF5C-E6A5-4A85-BC43-D7B085517855}"
+	ProjectSection(SolutionItems) = preProject
+		..\frontend\icons\hbb.png = ..\frontend\icons\hbb.png
+	EndProjectSection
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{6EDAE73A-A74A-437F-85DF-ED9B05703021}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{6EDAE73A-A74A-437F-85DF-ED9B05703021}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{6EDAE73A-A74A-437F-85DF-ED9B05703021}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{6EDAE73A-A74A-437F-85DF-ED9B05703021}.Release|Any CPU.Build.0 = Release|Any CPU
+		{5EAD3319-E78D-41A8-B640-B83113C86C12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{5EAD3319-E78D-41A8-B640-B83113C86C12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{5EAD3319-E78D-41A8-B640-B83113C86C12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{5EAD3319-E78D-41A8-B640-B83113C86C12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18C750DC-803E-44CF-A8C3-08CE9DADB1F6}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18C750DC-803E-44CF-A8C3-08CE9DADB1F6}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18C750DC-803E-44CF-A8C3-08CE9DADB1F6}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18C750DC-803E-44CF-A8C3-08CE9DADB1F6}.Release|Any CPU.Build.0 = Release|Any CPU
+		{DA920A96-62A0-4234-8566-6020AFB58F42}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{DA920A96-62A0-4234-8566-6020AFB58F42}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{DA920A96-62A0-4234-8566-6020AFB58F42}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{DA920A96-62A0-4234-8566-6020AFB58F42}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(NestedProjects) = preSolution
+		{6A42F696-FCCB-4ACC-9407-E4439BC36B16} = {99BBD132-4913-45B4-8D63-C3678F0AAB7C}
+		{649EC06C-8D09-4CD4-BCC9-D75C41A780B8} = {99BBD132-4913-45B4-8D63-C3678F0AAB7C}
+		{BFAFFF5C-E6A5-4A85-BC43-D7B085517855} = {99BBD132-4913-45B4-8D63-C3678F0AAB7C}
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {489F28A4-1EF1-4222-B86D-EB66BAF554D6}
+	EndGlobalSection
+EndGlobal

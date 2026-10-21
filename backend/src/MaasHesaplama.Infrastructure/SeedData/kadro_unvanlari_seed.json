@@ -1,0 +1,5764 @@
+[
+  {
+    "sira": 1,
+    "unvan": "Bilgisayar İşletmeni",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 2,
+    "unvan": "Mühendis",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 3,
+    "unvan": "İtfaiye Eri",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 4,
+    "unvan": "Şube Müdürü",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 5,
+    "unvan": "Zabıta Memuru",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 6,
+    "unvan": "Tekniker",
+    "asgariOgrenim": "Ön Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": "9/2",
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 7,
+    "unvan": "Veteriner Hekim",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 8,
+    "unvan": "Zabıta Komiseri",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 9,
+    "unvan": "Ekonomist",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 10,
+    "unvan": "Teknisyen",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 11,
+    "unvan": "İmar ve Şehircilik Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 12,
+    "unvan": "Peyzaj Mimarı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 13,
+    "unvan": "Şehir Plancısı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 14,
+    "unvan": "Mimar",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 15,
+    "unvan": "Uzman",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 16,
+    "unvan": "Şef",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 17,
+    "unvan": "Memur",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 18,
+    "unvan": "Tarımsal Hizmetler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 19,
+    "unvan": "Arkeolog",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 20,
+    "unvan": "Avukat",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 21,
+    "unvan": "Hizmetli",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 22,
+    "unvan": "İtfaiye Çavuşu",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 23,
+    "unvan": "Şoför",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 24,
+    "unvan": "Tahsildar",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 25,
+    "unvan": "Ambar Memuru",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 26,
+    "unvan": "Gassal",
+    "asgariOgrenim": "Ortaokul",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": "14/2",
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 600,
+        "2D": 600,
+        "3D": 600,
+        "4D": 600,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 27,
+    "unvan": "Hemşire",
+    "asgariOgrenim": "Ön Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": "9/2",
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 28,
+    "unvan": "Genel Sekreter Yardımcısı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4400,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4400,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4400,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 29,
+    "unvan": "Mutemet",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 30,
+    "unvan": "Sağlık Memuru",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 31,
+    "unvan": "Mali Hizmetler Uzmanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 32,
+    "unvan": "İç Denetçi",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 33,
+    "unvan": "Çevre Koruma ve Kontrol Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 34,
+    "unvan": "Strateji Uzmanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 35,
+    "unvan": "İstatistikçi",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 36,
+    "unvan": "Tabip",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/3",
+      "Yüksek Lisans": "7/1",
+      "Doktora": "6/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 5400,
+        "2D": 4600,
+        "3D": 3600,
+        "4D": 2900,
+        "5D": 2300,
+        "6D": 1900,
+        "7D": 1700,
+        "8D": 1550
+      },
+      "Yüksek Lisans": {
+        "1D": 5400,
+        "2D": 4600,
+        "3D": 3600,
+        "4D": 2900,
+        "5D": 2300,
+        "6D": 1900,
+        "7D": 1700,
+        "8D": 1550
+      },
+      "Doktora": {
+        "1D": 5400,
+        "2D": 4600,
+        "3D": 3600,
+        "4D": 2900,
+        "5D": 2300,
+        "6D": 1900,
+        "7D": 1700,
+        "8D": 1550
+      }
+    }
+  },
+  {
+    "sira": 37,
+    "unvan": "Kültür ve Sosyal İşler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 38,
+    "unvan": "Kütüphaneci",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 39,
+    "unvan": "Biyolog",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": 3600,
+        "3D": 2800,
+        "4D": 2200,
+        "5D": 1900,
+        "6D": 1750,
+        "7D": 1550,
+        "8D": 1450
+      }
+    }
+  },
+  {
+    "sira": 40,
+    "unvan": "Grafiker",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 41,
+    "unvan": "Eğitmen",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 42,
+    "unvan": "Sosyal Çalışmacı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 43,
+    "unvan": "Fizikçi",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 44,
+    "unvan": "Ulaşım Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 45,
+    "unvan": "Mali Hizmetler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 46,
+    "unvan": "Basın Yayın ve Halkla İlişkiler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 47,
+    "unvan": "Genel Sekreter",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 7000,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 7000,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 7000,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 48,
+    "unvan": "Daire Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 49,
+    "unvan": "İnsan Kaynakları ve Eğitim Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 50,
+    "unvan": "İşletme ve İştirakler Daire Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 51,
+    "unvan": "Bilgi İşlem Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 52,
+    "unvan": "Destek Hizmetleri Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 53,
+    "unvan": "İtfaiye Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 54,
+    "unvan": "İlçe Hizmetleri 1. Bölge Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 55,
+    "unvan": "Fen İşleri Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 56,
+    "unvan": "Park ve Bahçeler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 57,
+    "unvan": "Harita Teknikeri",
+    "asgariOgrenim": "Ön Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": "9/2",
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 2100,
+        "4D": 1700,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 58,
+    "unvan": "Programcı",
+    "asgariOgrenim": "Ön Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 59,
+    "unvan": "Sanat Tarihçisi",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 60,
+    "unvan": "Fizyoterapist",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": 1800,
+        "6D": 1700,
+        "7D": 1500,
+        "8D": 1400
+      }
+    }
+  },
+  {
+    "sira": 61,
+    "unvan": "Çözümleyici",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 62,
+    "unvan": "Dekoratör",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 63,
+    "unvan": "Sosyolog",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2800,
+        "2D": 2200,
+        "3D": 1700,
+        "4D": 1400,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 64,
+    "unvan": "Kameraman",
+    "asgariOgrenim": "Lise",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": "13/3",
+      "Ön Lisans": "10/2",
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 2100,
+        "2D": 1700,
+        "3D": 1400,
+        "4D": 1250,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 65,
+    "unvan": "Kimyager",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "8/1",
+      "Yüksek Lisans": "8/2",
+      "Doktora": "7/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 66,
+    "unvan": "Dış İlişkiler Dairesi Başkanı",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 4200,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  },
+  {
+    "sira": 67,
+    "unvan": "Özel Kalem Müdürü",
+    "asgariOgrenim": "Lisans",
+    "girisDereceKademe": {
+      "İlkokul": null,
+      "Ortaokul": null,
+      "Lise": null,
+      "Ön Lisans": null,
+      "Lisans": "9/1",
+      "Yüksek Lisans": "9/2",
+      "Doktora": "8/1"
+    },
+    "ekGostergeTablosu": {
+      "İlkokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ortaokul": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lise": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Ön Lisans": {
+        "1D": null,
+        "2D": null,
+        "3D": null,
+        "4D": null,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Yüksek Lisans": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      },
+      "Doktora": {
+        "1D": 3600,
+        "2D": 3000,
+        "3D": 2200,
+        "4D": 2100,
+        "5D": null,
+        "6D": null,
+        "7D": null,
+        "8D": null
+      }
+    }
+  }
+]

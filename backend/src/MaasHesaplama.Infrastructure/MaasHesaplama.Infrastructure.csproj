@@ -1,0 +1,25 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <RootNamespace>MaasHesaplama.Infrastructure</RootNamespace>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Infrastructure, Application'daki interface'leri (port) implemente eder. -->
+    <ProjectReference Include="..\MaasHesaplama.Application\MaasHesaplama.Application.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <!-- Seed JSON dosyaları derleme çıktısına kopyalanır. -->
+    <None Include="SeedData\*.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+  <!-- Not: Gerçek bir veritabanına geçerken buraya şu paketler eklenir:
+       Microsoft.EntityFrameworkCore, Microsoft.EntityFrameworkCore.SqlServer (veya Npgsql.EntityFrameworkCore.PostgreSQL) -->
+
+</Project>
