@@ -1,5 +1,5 @@
 // API tabanı: backend'i başka bir portta çalıştırıyorsanız burayı güncelleyin.
-const API_BASE = "http://localhost:5000/api";
+const API_BASE = "https://kadro-unvan-hesaplama.onrender.com/api";
 
 const $unvan = document.getElementById("unvan");
 const $ogrenim = document.getElementById("ogrenim");
