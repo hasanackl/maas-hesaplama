@@ -14,7 +14,7 @@ public sealed record MaasHesaplaRequest(
 /// <summary>Tek bir bileşenin (Ek Gösterge, Özel Hizmet Tazminatı vb.) döküm satırı.</summary>
 public sealed record HesaplamaKalemiDto(string Ad, string Formul, decimal Tutar);
 
-/// <summary>"Hesapla" sonucu — fotoğraftaki tabloyla birebir örtüşen döküm + toplam.</summary>
+/// <summary>"Hesapla" sonucu — resmi hesaplama tablosuyla birebir örtüşen döküm + toplam.</summary>
 public sealed record MaasHesaplaSonucDto(
     string AdSoyad,
     string UnvanAdi,

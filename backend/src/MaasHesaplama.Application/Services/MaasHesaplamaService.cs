@@ -6,7 +6,7 @@ using MaasHesaplama.Domain.ValueObjects;
 namespace MaasHesaplama.Application.Services;
 
 /// <summary>
-/// "2026 Yılı Memur Bileşen Hesaplama Tablosu" fotoğrafındaki formülleri uygular.
+/// "2026 Yılı Memur Bileşen Hesaplama Tablosu"ndaki formülleri uygular.
 /// Her bileşen Gösterge/Puan x Katsayı (x /100) şeklindedir; detaylar için README'deki
 /// "Hesaplama Mantığı" bölümüne bakınız.
 /// </summary>

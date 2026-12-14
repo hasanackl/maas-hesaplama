@@ -43,7 +43,7 @@
   },
   {
     "grup": "Saglik",
-    "_not": "Tabip, Hemşire, Sağlık Memuru vb. Tabip Ek Ödeme puanı (185) fotoğraftaki tablodan alınmıştır.",
+    "_not": "Tabip, Hemşire, Sağlık Memuru vb. Tabip Ek Ödeme puanı (185) 2026 hesaplama tablosundan alınmıştır.",
     "ozelHizmetGostergesi": 9500,
     "ozelHizmetPuani": 185,
     "ekOdemeGostergesi": 9500,

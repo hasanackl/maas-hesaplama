@@ -29,14 +29,15 @@ builder.Services.AddSwaggerGen();
 
 var app = builder.Build();
 
-if (app.Environment.IsDevelopment())
-{
-    app.UseSwagger();
-    app.UseSwaggerUI();
-}
+// Swagger canlıda da açık: API dokümantasyonu herkese açık bir demo projesi için.
+app.UseSwagger();
+app.UseSwaggerUI();
 
 app.UseCors(corsPolicy);
 
 app.MapControllers();
+
+// Kök adres Swagger arayüzüne yönlendirilir.
+app.MapGet("/", () => Results.Redirect("/swagger"));
 
 app.Run();

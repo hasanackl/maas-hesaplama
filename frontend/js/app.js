@@ -1,4 +1,4 @@
-// API tabanı: backend'i başka bir portta çalıştırıyorsanız burayı güncelleyin.
+// API tabanı: canlı backend (Render). Yerelde çalışırken http://localhost:5000/api kullanılır.
 const API_BASE = "https://kadro-unvan-hesaplama.onrender.com/api";
 
 const $unvan = document.getElementById("unvan");

@@ -3,7 +3,7 @@ using MaasHesaplama.Domain.Enums;
 namespace MaasHesaplama.Domain.Entities;
 
 /// <summary>
-/// Fotoğraftaki hesaplama tablolarının her birinde geçen "Puan" değerlerini
+/// Hesaplama tablolarının her birinde geçen "Puan" değerlerini
 /// PuanGrubu bazında tutar. Bu değerler ilgili yılın "Memur ve Diğer Kamu Görevlilerine
 /// Yapılacak Ek Ödemelerin Ödenmesine Dair Kararname" eki cetvellerinden alınır;
 /// bu projede TEMSİLİ (örnek) değerlerle seed edilmiştir — canlıya almadan önce

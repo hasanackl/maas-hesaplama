@@ -1,7 +1,7 @@
 namespace MaasHesaplama.Domain.Entities;
 
 /// <summary>
-/// Fotoğraftaki "2026 Yılı Memur Bileşen Hesaplama Tablosu" başlığındaki dönemsel katsayılar.
+/// "2026 Yılı Memur Bileşen Hesaplama Tablosu"ndaki dönemsel katsayılar.
 /// Her yıl/dönem (Ocak/Temmuz zam dönemleri) için ayrı bir kayıt tutulur.
 /// </summary>
 public sealed class Katsayilar
